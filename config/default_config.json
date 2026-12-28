@@ -1,0 +1,27 @@
+{
+    "active_profile": "Oracle 12c Local",
+    "profiles": {
+        "Oracle 12c Local": {
+            "container": "oracle12c",
+            "service": "ORCL",
+            "username": "system",
+            "password": "",
+            "port": 1521,
+            "windows_dump_path": "",
+            "container_dump_path": "",
+            "last_backup": "",
+            "last_restore": ""
+        },
+        "Oracle 19c Local": {
+            "container": "oracle19c",
+            "service": "ORCLCDB",
+            "username": "system",
+            "password": "",
+            "port": 1521,
+            "windows_dump_path": "",
+            "container_dump_path": "",
+            "last_backup": "",
+            "last_restore": ""
+        }
+    }
+}
